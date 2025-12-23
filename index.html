@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Enterprise Dashboard | Company Name</title>
+
+  <!-- Meta for SEO -->
+  <meta name="description" content="Enterprise-grade web application dashboard" />
+  <meta name="author" content="Company Name" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <style>
+    :root {
+      --primary-color: #0a2540;
+      --secondary-color: #635bff;
+      --background-color: #f6f9fc;
+      --text-color: #1f2933;
+      --border-color: #e5e7eb;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: var(--background-color);
+      color: var(--text-color);
+      line-height: 1.6;
+    }
+
+    header {
+      background-color: #ffffff;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 1rem 1.5rem;
+    }
+
+    .header-content {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo {
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: var(--primary-color);
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 1.5rem;
+    }
+
+    nav a {
+      text-decoration: none;
+      font-weight: 500;
+      color: var(--text-color);
+    }
+
+    nav a:hover {
+      color: var(--secondary-color);
+    }
+
+    main {
+      padding: 2rem 0;
+    }
+
+    .hero {
+      background-color: #ffffff;
+      border-radius: 8px;
+      padding: 2.5rem;
+      margin-bottom: 2rem;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    }
+
+    .hero h1 {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+      color: var(--primary-color);
+    }
+
+    .hero p {
+      max-width: 700px;
+      font-size: 1rem;
+      color: #4b5563;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      background-color: #ffffff;
+      border-radius: 8px;
+      padding: 1.5rem;
+      border: 1px solid var(--border-color);
+    }
+
+    .card h3 {
+      margin-bottom: 0.5rem;
+      color: var(--primary-color);
+    }
+
+    .card p {
+      font-size: 0.95rem;
+      color: #6b7280;
+    }
+
+    footer {
+      background-color: #ffffff;
+      border-top: 1px solid var(--border-color);
+      margin-top: 3rem;
+    }
+
+    footer p {
+      text-align: center;
+      font-size: 0.85rem;
+      color: #6b7280;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container header-content">
+      <div class="logo">CompanyName</div>
+      <nav>
+        <ul>
+          <li><a href="#">Dashboard</a></li>
+          <li><a href="#">Products</a></li>
+          <li><a href="#">Analytics</a></li>
+          <li><a href="#">Settings</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="container">
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <h1>Enterprise Dashboard</h1>
+      <p>
+        Monitor your organization’s performance, manage resources, and gain insights
+        using our secure, scalable enterprise platform.
+      </p>
+    </section>
+
+    <!-- Cards Section -->
+    <section class="grid">
+
+      <article class="card">
+        <h3>Revenue</h3>
+        <p>Track monthly and yearly revenue metrics in real time.</p>
+      </article>
+
+      <article class="card">
+        <h3>Users</h3>
+        <p>Manage active users, roles, and permissions securely.</p>
+      </article>
+
+      <article class="card">
+        <h3>Performance</h3>
+        <p>Analyze system performance and operational efficiency.</p>
+      </article>
+
+      <article class="card">
+        <h3>Compliance</h3>
+        <p>Ensure data security, audits, and regulatory compliance.</p>
+      </article>
+
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>© 2025 CompanyName. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
